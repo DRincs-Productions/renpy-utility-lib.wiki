@@ -1,4 +1,6 @@
-Flags are Boolean values, a good use is for example in quests to know quickly if MC has the possibility to do a certain thing, after unlocking it somehow.  
+Flags are Boolean values. Designed to have no problems with incompatibility of saves.
+
+A good use is for example in quests to know quickly if MC has the possibility to do a certain thing, after unlocking it somehow.  
 
 By default, values are false.
 
