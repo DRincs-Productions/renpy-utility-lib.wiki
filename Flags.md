@@ -24,7 +24,10 @@ $ get_flags("test1")
 $ set_flags("test1", True)
 ```
 
-## Development possibilities
+# Development possibilities
+
+## Ability to edit flags in constants
+
 The reason for this solution is that I needed to set flags in defined objects.
 
 The following example helps me to make you understand.
