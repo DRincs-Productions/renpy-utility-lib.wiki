@@ -13,3 +13,59 @@ define flag_keys = [ # All flags must be defined here
     "test2", # true
 ]
 ```
+
+## Get
+```renpy
+$ get_flags("test1")
+```
+
+## Set
+```renpy
+$ set_flags("test1", True)
+```
+
+## Development possibilities
+The reason for this solution is that I needed to set flags in defined objects.
+
+The following example helps me to make you understand.
+
+```py
+class Button:
+    def __init__(
+        self,
+        id: #.....
+        disabled: Union[bool, str] = False,
+    ):
+        self.disabled= disabled
+        # ... 
+
+
+    def is_disabled(self, flags: dict[str, bool] = {}) -> bool:
+        """"If disabled is a string: get the value of the flags system"""
+        if (isinstance(self.disabled, str)):
+            return get_flags(self.disabled, flags)
+        else:
+            return self.disabled
+```
+### Problem
+```renpy
+# ❌ Since it is defined with define this variable will not be able to be changed during execution. I cannot enable the button.
+# ✅ However, since it is a constant I can not worry about saving different versions. I can change the value of id as I want.
+define button = Button(id = "1", disabled = true)
+```
+
+### Solution
+```renpy
+# ✅ I can enable the button.
+# ✅ However, since it is a constant I can not worry about saving different versions. I can change the value of id as I want.
+
+define flag_keys = [
+    "disabled_1"
+]
+
+define button = Button(id = "1", disabled = "disabled_1")
+
+$ set_flags("disabled_1", True)
+
+$ value = button.is_disabled(flags)
+```
