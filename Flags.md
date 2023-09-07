@@ -1,11 +1,30 @@
+# Flags
 [Flags](https://github.com/DRincs-Productions/renpy-utility-lib/blob/master/game/flags.rpy) are Boolean values. Designed to have no problems with incompatibility of saves.
 
 A good use is for example in quests to know quickly if MC has the possibility to do a certain thing, after unlocking it somehow.  
 
 By default, values are false.
 
+## Usage
+**INFO**: For don't create problems if you not implement this in your project, the flags are not defined by default empty. BUT not save the changes.
+
+For implement this you need to add this in your project:
+
 ```renpy
-default flags = { # You can enhance the falg during the first (it is not recommended)
+default flags = { # You can enhance the flag during the first (it is not recommended)
+}
+define flag_keys = [ # All flags must be defined here
+]
+```
+
+If you want to add a flag you need to add it in `flags`.
+
+If you set a flag true by default you can add it in `flag_keys`.
+
+for example:
+
+```renpy
+default flags = { # You can enhance the flag during the first (it is not recommended)
     "test2": True # it is not recommended
 }
 define flag_keys = [ # All flags must be defined here
