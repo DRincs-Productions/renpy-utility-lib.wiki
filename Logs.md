@@ -8,7 +8,7 @@ define config.log = "log.txt"
 ```
 
 ## For Enable and Custom a game notification
-For enable the game notification you need read the [Notification System](#notification) section.
+For enable the game notification you need read the [Notification System](Notification) section.
 
 For custom the game notification you need to add this in your project:
 ```renpy
