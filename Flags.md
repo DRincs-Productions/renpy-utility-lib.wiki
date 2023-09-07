@@ -34,11 +34,13 @@ define flag_keys = [ # All flags must be defined here
 ```
 
 ## Get
+Get the value of a flag.
 ```renpy
 $ get_flags("test1")
 ```
 
 ## Set
+Set the value of a flag.
 ```renpy
 $ set_flags("test1", True)
 ```
