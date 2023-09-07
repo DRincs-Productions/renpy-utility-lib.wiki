@@ -13,7 +13,7 @@ For disable the game notification you need to add this in your project:
 call disable_notifyEx
 ```
 
-## exemple
+## Exemple
 ```renpy
 notify_add("This is a text notify")
 notify_add("This is a text notify", image)
