@@ -33,6 +33,14 @@ define flag_keys = [ # All flags must be defined here
 ]
 ```
 
+### For improve delete the expired flags after a update
+For improve delete the expired flags after a update you need to add this in `core.rpy`:
+```renpy
+label after_load:
+    # renpy-utility-lib
+    $ update_flags()
+```
+
 ## Get
 Get the value of a flag.
 ```renpy
