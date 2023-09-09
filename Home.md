@@ -1,4 +1,4 @@
-# Home
+# Wiki
 Please read this:
 * [Flags](Flags)
 * [Logs](Logs)
