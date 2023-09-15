@@ -11,25 +11,17 @@ By default, values are false.
 For implement this you need to add this in your project:
 
 ```renpy
-default flags = { # You can enhance the flag during the first (it is not recommended)
-}
 define flag_keys = [ # All flags must be defined here
 ]
 ```
 
-If you want to add a flag you need to add it in `flags`.
-
-If you set a flag true by default you can add it in `flag_keys`.
+If you want to add a flag you need to add it in `flag_keys`.
 
 for example:
 
 ```renpy
-default flags = { # You can enhance the flag during the first (it is not recommended)
-    "test2": True # it is not recommended
-}
 define flag_keys = [ # All flags must be defined here
     "test1", # false
-    "test2", # true
 ]
 ```
 
