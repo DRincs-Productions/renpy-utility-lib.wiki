@@ -4,6 +4,7 @@ Please read this:
 * [Logs](Logs)
 * [Notification](Notification)
 * [Character Disct](Character-Disct)
+* [Countdown](Countdown)
 
 ## Install
 
