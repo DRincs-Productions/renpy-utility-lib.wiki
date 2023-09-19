@@ -6,7 +6,7 @@ Exemple:
 ```renpy
 label start
     "Train boxing."
-    show screen countdown(timer_range=5, not_click_call='menu_slow')
+    show screen countdown(timer_range=5, not_click_label='menu_slow')
     menu:
         "Attacks":
             hide screen countdown
