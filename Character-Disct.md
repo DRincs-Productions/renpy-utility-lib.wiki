@@ -22,7 +22,7 @@ DRCharacter() is a class that contains following parameters:
 
 ## Development possibilities
 
-### Matching an icon to a dictionary key
+### Matching an character icon to a dictionary key
 
 In renpy the use of dictionaries is very useful especially for linking renpy-managed values to our own values.
 
