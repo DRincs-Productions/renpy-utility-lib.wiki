@@ -42,7 +42,7 @@ label after_load:
 Get the value of a flag.
 
 ```renpy
-get_flags("test1")
+$ get_flags("test1")
 ```
 
 ## Set
@@ -50,7 +50,7 @@ get_flags("test1")
 Set the value of a flag.
 
 ```renpy
-set_flags("test1", True)
+$ set_flags("test1", True)
 ```
 
 ## update_current_flags
@@ -65,9 +65,9 @@ Example:
 label update_current_flags
     # check if today is a weekend
     if today in ["Saturday", "Sunday"]:
-        set_flags("weekend", True)
+        $ set_flags("weekend", True)
     else:
-        set_flags("weekend", False)
+        $ set_flags("weekend", False)
     return
 ```
 
