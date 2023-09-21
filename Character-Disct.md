@@ -38,6 +38,7 @@ define character_values = {
         "love" : 0,
     },
 }
+```
 
 #### Problem
 
