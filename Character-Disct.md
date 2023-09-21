@@ -26,24 +26,18 @@ DRCharacter() is a class that contains following parameters:
 
 In renpy the use of dictionaries is very useful especially for linking renpy-managed values to our own values.
 
-```py
-class Button:
-    def __init__(
-        self,
-        id: #.....
-        disabled: Union[bool, str] = False,
-    ):
-        self.disabled= disabled
-        # ... 
+Since Ren'Py games are created to interact with characters, something similar is often used to link of one's values to a character:
 
-
-    def is_disabled(self, flags: dict[str, bool] = {}) -> bool:
-        """"If disabled is a string: get the value of the flags system"""
-        if (isinstance(self.disabled, str)):
-            return get_flags(self.disabled, flags)
-        else:
-            return self.disabled
-```
+```renpy
+define character_values = {
+    "mc" : {
+        "icon" : "mc icon",
+    },
+    "alice" : {
+        "icon" : "alice icon",
+        "love" : 0,
+    },
+}
 
 #### Problem
 
