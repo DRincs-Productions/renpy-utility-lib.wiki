@@ -42,11 +42,9 @@ define character_values = {
 
 #### Problem
 
-```renpy
-# ❌ Since it is defined with define this variable will not be able to be changed during execution. I cannot enable the button.
-# ✅ However, since it is a constant I can not worry about saving different versions. I can change the value of id as I want.
-define button = Button(id = "1", disabled = true)
-```
+But how to pass my additional values to multiple libraries?
+
+One solution would be to pass each class I am creating parameters to either a class or Ren'Py Character.
 
 #### Solution
 
