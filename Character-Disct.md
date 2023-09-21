@@ -2,7 +2,6 @@
 
 The Character Disct is a dictionary that contains all the characters in the game.
 This is useful for get a value corresponding to a character, from olther libraries.
-This Dictionary must contain the key and the value, the value must be a DRCharacter().
 
 Example:
 
