@@ -1,4 +1,4 @@
-# Character Disct
+# Character Properties Method
 
 Since Ren'Py games are created to interact with characters, is very useful to 'link' the varaibles of the game with the characters.
 
