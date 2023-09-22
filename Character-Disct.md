@@ -1,64 +1,26 @@
 # Character Disct
 
-The Character Disct is a dictionary that contains all the characters in the game.
-This is useful for get a value corresponding to a character, from olther libraries.
+Since Ren'Py games are created to interact with characters, is very useful to 'link' the varaibles of the game with the characters.
 
-Example:
+Into [Ren'Py Character](https://www.renpy.org/doc/html/dialogue.html#Character) yuo can add parameters with a name and a value that you like. this is very useful.
 
-```renpy
-define character_dict = {
-    "mc": DRCharacter(character = mc, icon = mc_icon),
-    "a": DRCharacter(character = a, icon = a_icon, info_screen = "a_info_screen"),
-}
-```
+But if you want to create a library and you whont a variable of character, you need to know the name of the variable.
 
-## DRCharacter
+So I want created a costant name for the variables of the characters, used into the my library.
 
-DRCharacter() is a class that contains following parameters:
+This is a list of the variables ( **all variables are optional** ):
 
-* character: is required, this is the [Ren'Py Character](https://www.renpy.org/doc/html/dialogue.html#Character)
-* icon: is required, this a icon of the character.
-* info_screen: is optional, this is a screen that contains the information of the character. This is used from [DS-toolkit](https://github.com/DRincs-Productions/DS-toolkit).
+* `icon`: is a string with the name of the icon or path of the character icon. I used into the [NQTR-System](https://github.com/DRincs-Productions/NQTR-System) for the character icon.
+* `info_screen`: is a string, this is a screen that contains the information of the character. This is used for example in the [DS-toolkit](https://github.com/DRincs-Productions/DS-toolkit).
 
-## Development possibilities
+Also to avoid problems in "what must be instantiated first" all [Ren'Py Character](https://www.renpy.org/doc/html/dialogue.html#Character) must istantiate into `init -1`.
 
-### Matching an character icon to a dictionary key
-
-In renpy the use of dictionaries is very useful especially for linking renpy-managed values to our own values.
-
-Since Ren'Py games are created to interact with characters, something similar is often used to link of one's values to a character:
+example:
 
 ```renpy
-define character_values = {
-    "mc" : {
-        "icon" : "mc icon",
-    },
-    "alice" : {
-        "icon" : "alice icon",
-        "love" : 0,
-    },
-}
+init -1:
+    define mc = Character("Player")
+    define a = Character("Alice", icon = "icon/Alice.webp", info_screen = "a_info_screen")
+    define an = Character("Ann", icon = "icon/Ann.webp")
 ```
 
-#### Problem
-
-But how to pass my additional values to multiple libraries?
-
-One solution would be to pass each class I am creating parameters to either a class or Ren'Py Character.
-
-#### Solution
-
-```renpy
-# ✅ I can enable the button.
-# ✅ However, since it is a constant I can not worry about saving different versions. I can change the value of id as I want.
-
-define flag_keys = [
-    "disabled_1"
-]
-
-define button = Button(id = "1", disabled = "disabled_1")
-
-$ set_flags("disabled_1", True)
-
-$ value = button.is_disabled(flags)
-```
