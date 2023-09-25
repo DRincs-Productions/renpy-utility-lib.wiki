@@ -5,7 +5,7 @@ Please read this:
 * [Flags](Flags)
 * [Logs](Logs)
 * [Notification](Notification)
-* [Character Disct](Character-Disct)
+* [Character Properties Method](Character-Properties-Method)
 * [Countdown](Countdown)
 
 ## Install
