@@ -1,6 +1,6 @@
 # Character Properties Method
 
-Since Ren'Py games are created to interact with characters, is very useful to 'link' the varaibles of the game with the characters.
+Since Ren'Py games are created to interact with characters, is very useful 'link' the varaibles of the game with the characters.
 
 Into [Ren'Py Character](https://www.renpy.org/doc/html/dialogue.html#Character) yuo can add parameters with a name and a value that you like. this is very useful.
 
