@@ -2,9 +2,7 @@
 
 Since Ren'Py games are created to interact with characters, is very useful 'link' the varaibles of the game with the characters.
 
-Into [Ren'Py Character](https://www.renpy.org/doc/html/dialogue.html#Character) yuo can add parameters with a name and a value that you like. this is very useful.
-
-But if you want to create a library and you whont a variable of character, you need to know the name of the variable.
+Into [Ren'Py Character](https://www.renpy.org/doc/html/dialogue.html#Character) yuo can add parameters with a name and a value that you like. this is very useful, but if you want to create a library and you whont a variable of character, you need to know the name of the variable.
 
 So I want created a costant name for the variables of the characters, used into the my library.
 
