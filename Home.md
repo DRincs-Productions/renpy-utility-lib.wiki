@@ -7,7 +7,7 @@ Please read this:
 * [Notification](Notification)
 * [Character Properties Method](Character-Properties-Method)
 * [Countdown](Countdown)
-* [Ren'Py Layered Image Masks by Feniks](https://feniksdev.itch.io/renpy-layered-image-masks)
+* [Ren'Py Layered Image Masks by Feniks](https://feniksdev.com/how-to-mask-images-in-renpy)
 
 ## Install
 
